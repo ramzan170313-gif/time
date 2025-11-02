@@ -1,0 +1,144 @@
+.time{
+    width: 700px ;
+    height: 700px;
+    border: 5px solid black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+}
+h1{
+    font-size: 80px;
+    position: absolute;
+}
+.h12{
+     top: -20px;
+     left: 300px;
+}
+.h1{
+right: 150px;
+    top: 40px;
+}
+.h2{
+   top: 140px;
+    right: 70px;
+}
+.h3{
+    
+     top: 250px;
+    right: 40px;
+}
+.h4{
+    right:70px;
+    bottom: 140px;
+}
+.h5{
+    right: 150px;
+    bottom: 40px;
+}
+.h6{
+     bottom: -20px;
+     left: 320px;
+}
+.h7{
+     left: 150px;
+    bottom: 40px;
+}
+.h8{
+     left:70px;
+    bottom: 140px;
+}
+.h9{
+     top: 250px;
+    left: 40px;
+}
+.h10{
+    top: 140px;
+    left: 70px;
+}
+.h11{
+    left: 150px;
+    top: 40px;
+}
+.dh1{
+    display: flex;
+    gap: 50px;
+
+}
+.hour{
+    width: 20px;
+    height: 150px;
+    background-color: black;
+    border-top-right-radius:100px;
+     border-top-left-radius:100px;
+    
+}
+@keyframes spin{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+.help{
+     width: 20px;
+    height: 150px;
+}
+.dhour{
+    animation: spin linear 30s infinite;
+    position: absolute;
+}
+.minut{
+    width: 15px;
+    height: 180px;
+    background-color: black;
+    border-top-right-radius:100px;
+     border-top-left-radius:100px;
+}
+.help1{
+     width: 20px;
+    height: 180px;
+}
+.dminut{
+    position: absolute;
+    animation: spin1 linear 20s infinite;
+}
+@keyframes spin1{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+.sec{
+     width: 10px;
+    height: 200px;
+    background-color: black;
+    border-top-right-radius:100px;
+     border-top-left-radius:100px;
+}
+.help2{
+     width: 20px;
+    height: 200px;
+}
+.dsec{
+    position: absolute;
+    animation: spin2 linear 10s infinite;
+}
+@keyframes spin2{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
